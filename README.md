@@ -11,11 +11,10 @@ Building production-oriented AI systems that combine LLMs, hybrid retrieval, mem
 - Knowledge Graphs
 - MLOps
 - Machine Learning
-- Backend Engineering
 
 ## Tech Stack
 
-**Languages:** Python, C++, Java, SQL, JavaScript
+**Languages:** Python, SQL
 
 **AI/ML:** PyTorch, TensorFlow, Scikit-learn, Hugging Face, LangChain, LangGraph
 
@@ -34,4 +33,4 @@ Building production-oriented AI systems that combine LLMs, hybrid retrieval, mem
 
 - GitHub: https://github.com/<your-username>
 - LinkedIn: https://linkedin.com/in/<your-profile>
-- Email: <your-email>
+- Email: official.mohar.d@gmail.com
