@@ -1,16 +1,37 @@
-## Hi there 👋
+# Mohar Das
 
-<!--
-**mohar-xe/mohar-xe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Engineer focused on Agentic AI, Retrieval Systems, and Knowledge Graphs.
 
-Here are some ideas to get you started:
+Building production-oriented AI systems that combine LLMs, hybrid retrieval, memory, and multi-agent orchestration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+
+- Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- Knowledge Graphs
+- MLOps
+- Machine Learning
+- Backend Engineering
+
+## Tech Stack
+
+**Languages:** Python, C++, Java, SQL, JavaScript
+
+**AI/ML:** PyTorch, TensorFlow, Scikit-learn, Hugging Face, LangChain, LangGraph
+
+**Data:** PostgreSQL, PGVector, KuzuDB, MongoDB
+
+**Backend:** FastAPI, Flask
+
+**DevOps:** Docker, Git, Linux
+
+## Currently
+
+- Building **Grey**, a multi-agent research & knowledge synthesis system.
+- Exploring long-term memory, hybrid retrieval, and agent architectures.
+
+## Connect
+
+- GitHub: https://github.com/<your-username>
+- LinkedIn: https://linkedin.com/in/<your-profile>
+- Email: <your-email>
