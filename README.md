@@ -31,6 +31,5 @@ Building production-oriented AI systems that combine LLMs, hybrid retrieval, mem
 
 ## Connect
 
-- GitHub: https://github.com/<your-username>
-- LinkedIn: https://linkedin.com/in/<your-profile>
+- LinkedIn: https://linkedin.com/in/mohardas
 - Email: official.mohar.d@gmail.com
